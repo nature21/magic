@@ -1,0 +1,4 @@
+numpy==1.23.5
+jacinle==1.0.4
+opencv-python==4.10.0.84
+setuptools<70
